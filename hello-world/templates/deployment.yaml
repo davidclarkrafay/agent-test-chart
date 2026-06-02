@@ -18,6 +18,7 @@ spec:
         test2: label
         test4: superlabel
         test5: mutate
+        switch: supermutate
     spec:
       serviceAccountName: {{ include "hello-world.serviceAccountName" . }}
       containers:

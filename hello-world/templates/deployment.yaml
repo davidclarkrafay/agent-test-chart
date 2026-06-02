@@ -18,6 +18,7 @@ spec:
         test2: label
         test4: superlabel
         test5: mutate
+        test7: tag
         testt6: localcommit
         mutate: chartdir
         supermutate: superdir

@@ -19,6 +19,7 @@ spec:
         test4: superlabel
         test5: mutate
         mutate: chartdir
+        supermutate: superdir
     spec:
       serviceAccountName: {{ include "hello-world.serviceAccountName" . }}
       containers:

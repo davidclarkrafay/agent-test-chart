@@ -21,6 +21,7 @@ spec:
         test7: tag
         testt6: localcommit
         test8: google-meet
+        test9: old-image
         mutate: chartdir
         supermutate: superdir
 

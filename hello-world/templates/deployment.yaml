@@ -20,8 +20,10 @@ spec:
         test5: mutate
         test7: tag
         testt6: localcommit
+        test8: google-meet
         mutate: chartdir
         supermutate: superdir
+
     spec:
       serviceAccountName: {{ include "hello-world.serviceAccountName" . }}
       containers:

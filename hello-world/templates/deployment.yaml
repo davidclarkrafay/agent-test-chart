@@ -23,6 +23,7 @@ spec:
         test8: google-meet
         test9: old-image
         test10: deleted_branch
+        test11: patch
         mutate: chartdir
         supermutate: superdir
 
